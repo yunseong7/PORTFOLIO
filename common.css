@@ -1,0 +1,53 @@
+@charset "utf-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans&display=swap');
+@font-face {
+    font-family: 'Cafe24 Ssurround';
+    src: url(Cafe24Ssurround-v2.0.woff);
+  }
+
+@font-face {
+	font-family: 'Pretendard Variable';
+	src: url('woff2/PretendardVariable.woff2') format('woff2-variations');
+}
+
+  
+  html, body, div, span, applet, object, iframe,
+  h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+  a, abbr, acronym, address, big, cite, code,
+  del, dfn, em, img, ins, kbd, q, s, samp, small,
+  strike, strong, sub, sup, tt, var, b, u, i,
+  center, dl, dt, dd, ol, ul, li, fieldset, form,
+  label, legend, table, caption, tbody, tfoot, thead,
+  tr, th, td, article, aside, canvas, details, embed,
+  figure, figcaption, main, footer, header, hgroup,
+  menu, nav, output, ruby, section, summary, time,
+  mark, audio, video{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #333333;
+    font-family: "Pretendard Variable";
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+ul, ol{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+}
+
+img{
+    width: 100%;
+}
+
+.clear::after {
+	content: "";
+	clear: both;
+	display: block;
+}

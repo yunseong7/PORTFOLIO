@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="common.css">
+    <link rel="stylesheet" href="index.css">
+    <script src="jquery.min.js"></script>
+    <script src="script.js"></script>
+    <title>김윤성 | 포트폴리오 by 2025</title>
+    <link rel="icon" href="img/logo.png">
+</head>
+
+<body>
+    <div id="wrap">
+        <header>
+            <nav>
+                <h1 id="logo"></h1>
+                <ul id="pc_menu">
+                    <li id="pc_home">HOME</li>
+                    <li id="pc_about">ABOUT</li>
+                    <li id="pc_work">WORK</li>
+                    <li id="pc_contact">CONTACT</li>
+                </ul>
+                <!-- <div id="mobile_menu_btn">
+                    <img src="img/menu.png" alt="mobile_menu">
+                </div>
+                <div id="mobile_list">
+                    <div id="mobile_menuBox">
+                        <div id="mobile_menu_close">
+                            <img src="img/close.png" alt="mobile_close">
+                        </div>
+                        <ul id="mobile_menu">
+                            <li id="m_home">HOME</li>
+                            <li id="m_about">ABOUT</li>
+                            <li id="m_work">WORK</li>
+                            <li id="m_contact">CONTACT</li>
+                        </ul>
+                    </div>
+                </div>                 -->
+            </nav>
+        </header>
+
+        <main>
+            <div id="homeDiv" class="content">
+                <div id="homeCover"></div>
+                <div id="homeText"></div>
+                <div id="homeScroll">
+                    <div id="mouseText">Scroll</div>
+                    <div id="mouseDiv">
+                        <div id="mouseWheel"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="aboutDiv" class="content">
+                <div id="aboutBox" class="inner">
+                    <div id="titleBox">
+                        <h2 class="title">ABOUT</h2>
+                    </div>
+                    <div id="photo" class="card">
+                        <img src="img/about_img.jpg" alt="프로필 이미지" id="photoBox">
+                    </div>
+                    <div id="comment" class="card">
+                        <p>
+                            안녕하세요! 완성작에 희열을 느끼는 웹 퍼블리셔
+                            <strong>김윤성</strong> 입니다.
+                            <br><br>
+
+                            웹 페이지 제작에 흥미를 느끼고
+                            <strong>완성 했을때의 희열을 동력</strong>
+                            으로 공부 중인 웹 퍼블리셔입니다.
+                            <br><br>
+
+                            기초가 되는 기획에 참여하면서
+                            <strong>기획에 대한 관심</strong>이 생겼고,
+                            퍼블리싱에 국한되지 않고
+                            <strong>디자인 영역에서의 역량</strong>
+                            또한 발전하고자 합니다.
+                            <br><br>
+
+                            다른 분야에서의 경험으로 다양한 구성원과의
+                            <strong>원활한 소통이 가능</strong>하며,
+                            만족하지 않기에 <strong>계속해서 발전할 수 있는 인재</strong>가
+                            되겠습니다.
+                            <br><br>
+
+                            <strong>책임감</strong>, <strong>꼼꼼함</strong>,
+                            <strong>바위 같은 우직함</strong>으로 업무에서 꾸준한
+                            <strong>집중력</strong>을 유지하며 안정적인
+                            <strong>결과물</strong>을 만들어낼 수 있습니다.
+                        </p>
+                    </div>
+                    <div id="skill" class="card">
+                        <h3>SKILL</h3>
+                        <ul id="skill_list">
+                            <li>
+                                <div class="skill_box">
+                                    <div class="skill_title">
+                                        <img src="img/html5.png" alt="html5">
+                                        <h4>HTML5</h4>
+                                    </div>
+                                    <div class="skill_graph">
+                                        <div class="skill1_graph"></div>
+                                    </div>
+                                </div>                                
+                            </li>
+                            <li>
+                                <div class="skill_box">
+                                    <div class="skill_title">
+                                        <img src="img/css3.png" alt="css3">
+                                        <h4>CSS3</h4>
+                                    </div>
+                                    <div class="skill_graph">
+                                        <div class="skill2_graph"></div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="skill_box">
+                                    <div class="skill_title">
+                                        <img src="img/js.svg" alt="js">
+                                        <h4>Javascript</h4>
+                                    </div>
+                                    <div class="skill_graph">
+                                        <div class="skill3_graph"></div>
+                                    </div>
+                                </div>              
+                            </li>
+                            <li>
+                                <div class="skill_box">
+                                    <div class="skill_title">
+                                        <img src="img/jquery.png" alt="jquery">
+                                        <h4>JQuery</h4>
+                                    </div>
+                                    <div class="skill_graph">
+                                        <div class="skill4_graph"></div>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div id="experience" class="card">
+                        <h3>EXPERIENCE</h3>
+                        <ul class="text_list">
+                            <li>
+                                <h4>2024.10 ~ 2024.12</h4>
+                                NAPS 퍼블리셔
+                            </li>
+                            <li>
+                                <h4>2020.03 ~ 2021.03</h4>
+                                이비즈웨이 WMS개발팀
+                            </li>
+                        </ul>
+                    </div>
+                    <div id="education" class="card">
+                        <h3>EDUCATION</h3>
+                        <ul class="text_list">
+                            <li>
+                                <h4>2021.11 ~ 2022.02</h4>
+                                TIS정보기술교육센터
+                            </li>
+                            <li>
+                                <h4>2014.03 ~ 2020.02</h4>
+                                유한대학교 IT소프트웨어공학과
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div id="workDiv" class="content">
+                <div class="inner">
+                    <div id="titleBox">
+                        <h2 class="title">WORK</h2>
+                    </div>
+                    <ul id="work_list">
+                        <li>
+                            <div class="work_imgBox">
+                                <a href="https://yunseong7.github.io/RAG/">
+                                    <img src="img/rag_home.png" alt="rag">                                    
+                                </a>
+                            </div>
+                            <div class="work_text">
+                                <h3>RAG</h3>
+                                <p>Web | 기획 · 디자인 · 퍼블리싱 · 반응형</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="work_imgBox">
+                                <a href="https://yunseong7.github.io/Taas/">
+                                    <img src="img/taas_home.png" alt="taas">
+                                </a>
+                            </div>
+                            <div class="work_text">
+                                <h3>오늘배송</h3>
+                                <p>Web | 퍼블리싱 · 반응형</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="work_imgBox">
+                                <a href="https://yunseong7.github.io/DDP/">
+                                    <img src="img/ddp_home.png" alt="ddp">
+                                </a>
+                            </div>
+                            <div class="work_text">
+                                <h3>DDP</h3>
+                                <p>Web | 기획 · 퍼블리싱 · 반응형</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="work_imgBox">
+                                <a href="https://yunseong7.github.io/market_kurly/">
+                                    <img src="img/market_kurly_home.png" alt="market_kurly">
+                                </a>
+                            </div>
+                            <div class="work_text">
+                                <h3>마켓컬리</h3>
+                                <p>Web | 퍼블리싱</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="work_imgBox">
+                                <a href="https://yunseong7.github.io/burgerking/">
+                                    <img src="img/burgerking_home.png" alt="burgerking">
+                                </a>
+                            </div>
+                            <div class="work_text">
+                                <h3>버거킹</h3>
+                                <p>Web | 퍼블리싱</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="work_imgBox">
+                                <a href="https://yunseong7.github.io/bonvoyage/">
+                                    <img src="img/bonvoyage_home.png" alt="bonvoyage" class="work_text">
+                                </a>
+                            </div>
+                            <div class="work_text">
+                                <h3>Bonvoyage</h3>
+                                <p>Web | 기획 · 퍼블리싱 · 반응형</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div id="contactDiv" class="content">
+                <div class="inner">
+                    <div id="titleBox">
+                        <h2 class="title">CONTACT</h2>
+                    </div>
+                    <div id="email">
+                      <a href="mailto:yunseong7@naver.com">
+                        <img src="img/mail.png" alt="E-MAIL">
+                        <h3>yunseong7@naver.com</h3>
+                      </a>
+                    </div>
+                    <div id="visit">
+                        <p>
+                        궁금하신 점이 있으시다면 연락 남겨주십시오.<br>
+                        확인 후 빠르게 회신 드리겠습니다.
+                        </p>
+                    </div>
+                    <!-- <div id="rolling">
+                            <span class="roll_text">Thank's for visiting my portfolio</span>
+                            <span class="roll_text">Thank's for visiting my portfolio</span>
+                    </div> -->
+                </div>
+                <div id="bottom">
+                    <span>© KIM YUNSEONG. ALL Rights Reserved.</span>
+                </div>
+            </div>            
+        </main>
+    </div>
+</body>
+</html>

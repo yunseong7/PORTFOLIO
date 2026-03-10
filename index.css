@@ -1,0 +1,835 @@
+@charset "utf-8";
+
+html{
+    scroll-behavior: smooth;
+}
+
+body::-webkit-scrollbar {
+    display: none;  
+  }
+
+body{
+    width: 100%;
+    height: 100dvh;
+    overflow-x: hidden;
+}
+
+#wrap{
+    width: 100%;
+    height: 100dvh;
+}
+
+header{
+    width: 100%;
+    height: 80px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+}
+
+header.on{
+    background: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 2px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+nav{
+    width: 90%;
+    max-width: 1200px;
+    height: 80px;
+    background-color: transparent;
+    margin: 0 auto;
+    position: relative;
+}
+
+#logo{
+    display: flex;
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    cursor: pointer;
+    width: 70px;
+    height: 70px;
+    background-image: url(img/logo.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+#pc_menu{
+    position: absolute;
+    right: 5px;
+    top: 5px;
+    height: 70px;
+    line-height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+#pc_menu>li{
+    color: #D1D5DB;
+    font-size: clamp(10px, 2vw, 32px);
+    font-weight: 400;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+    cursor: pointer;
+}
+
+#pc_menu>li.on{
+    color: #333333;
+}
+
+#pc_menu>li:hover{
+    color: #6b66ff;
+    text-decoration: underline;
+    text-decoration-color: #6b66ff;
+    text-decoration-thickness: 2.5px;
+}
+
+#mobile_menu_btn{
+    display: none;
+}
+
+#mobile_list{
+    display: none;
+}
+
+main{
+    width: 100%;
+    height: 100dvh;
+}
+
+.content{
+    width: 100%;
+    height: 100dvh;
+    position: relative;
+}
+
+.content.lock{
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+}
+
+.inner{
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    max-width: 1200px;
+    width: 90%;
+    height: calc(100dvh - 80px);
+    background-color: transparent;
+    --height: calc((100dvh - 80px) * 0.15);
+    --margin: calc((100dvh - 80px) * 0.05);
+    overflow: hidden;
+}
+
+#homeDiv{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background-image: url(img/bg_img.png);
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    overflow: hidden;
+}
+
+#homeCover{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.55),
+        rgba(0, 0, 0, 0.15),
+        rgba(0, 0, 0, 0.6)
+    );
+    z-index: 1;
+    inset: 0;
+}
+
+#homeText{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #D1D5DB;
+    font-size: 7vw;
+    font-weight: 700;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+    z-index: 10;
+    text-align: center;
+}
+
+#homeScroll{
+    position: absolute;
+    left: 50%;
+    bottom: 10%;
+    transform: translateX(-50%);
+    z-index: 10;
+    width: 70px;
+    height: 70px;
+    animation: scroll 1.5s infinite;
+}
+
+/* 마우스 아이콘 */
+#mouseText{
+    text-align: center;
+    color: #FFFFFF;
+    font-size: 14px;
+}
+
+#mouseDiv {
+  width: 26px;
+  height: 42px;
+  border: 3px solid #FFFFFF;
+  border-radius: 14px;
+  position: relative;
+  margin: 5px 0 0 22px;
+}
+
+#mouseWheel {
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 4px;
+  height: 8px;
+  background: #FFFFFF;
+  border-radius: 2px;
+}
+
+
+
+@keyframes scroll {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+  50% {
+    opacity: 1;
+    transform: translate(-50%, 10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+
+#aboutDiv{
+    
+}
+
+#aboutBox{
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+}
+
+#titleBox{
+    width: 100%;
+    height: var(--height);
+    line-height: var(--height);
+}
+
+.title{
+    width: 100%;
+    height: 100%;
+    font-size: clamp(24px, 2.5vw, 60px);
+    font-weight: bold;
+    letter-spacing: 0.1rem;
+}
+
+.card{
+    border-radius: 14px;
+    margin: 0;
+    box-shadow: 5px 5px 3px 0 rgba(0, 0, 0, 0.2);
+}
+
+.card h3{
+    /* font-size: 1.2vw; */
+    font-size: clamp(16px, 1.2vw, 30px);
+}
+
+#photo{
+    width: 30%;
+    height: 50%;
+    margin-right: 4%;
+    border-radius: 14px;
+    border: 0;
+}
+
+#photoBox{
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: 14px;
+}
+
+#comment{
+    width: 65%;
+    height: 50%;
+}
+
+#comment>p{
+    width: 100%;
+    height: 100%;
+    padding: 0 5px;
+    color: #555555;
+    font-weight: 400;
+    font-size: clamp(16px, 1.3vw, 20px);
+}
+
+#comment>p>strong{
+    color: #444444;
+    font-weight: 800;
+    text-decoration: underline;
+}
+
+#skill{
+    width: 30%;
+    height: 25%;
+    margin: var(--margin) 5% 0 0;
+}
+
+#skill_list{
+    width: 95%;
+    height: 80%;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#skill_list li{
+    position: relative;
+    width: 50%;
+    height: 50%;
+}
+
+.skill_box{
+    position: absolute;
+    bottom: 0%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    height: 80%;
+}
+
+.skill_title{
+    display: flex;
+    width: 100%;
+    height: max(30px, 40%);
+}
+
+.skill_title img{
+    width: max(30px, 1.5vw);
+    height: max(30px, 1.5vw);
+}
+
+.skill_title h4{
+    font-size: clamp(16px, 1.2vw, 24px);
+    /* width: max(30px, 1.5vw); */
+    height: max(30px, 1.5vw);
+}
+
+.skill_graph{
+    width: 100%;
+    height: 30%;
+    background-color: #dcdcdc;
+    border-radius: 20px;
+    margin-top: 10px;
+}
+.skill1_graph{
+    width: 90%;
+    height: 100%;
+    border-radius: 20px;
+    background: linear-gradient(270deg, rgba(175, 255, 250, 1) 0%, rgba(100, 100, 255, 1) 100%);
+}
+.skill2_graph{
+    width: 85%;
+    height: 100%;
+    border-radius: 20px;
+    background: linear-gradient(270deg, rgba(175, 255, 250, 1) 0%, rgba(100, 100, 255, 1) 100%);
+}
+.skill3_graph{
+    width: 70%;
+    height: 100%;
+    border-radius: 20px;
+    background: linear-gradient(270deg, rgba(175, 255, 250, 1) 0%, rgba(100, 100, 255, 1) 100%);
+}
+.skill4_graph{
+    width: 80%;
+    height: 100%;
+    border-radius: 20px;
+    background: linear-gradient(270deg, rgba(175, 255, 250, 1) 0%, rgba(100, 100, 255, 1) 100%);
+}
+
+#experience{
+    width: 30%;
+    height: 25%;
+    margin: var(--margin) 4% 0 0;
+}
+
+#education{
+    width: 30%;
+    height: 25%;
+    margin-top: var(--margin);
+}
+
+.text_list{
+    width: 90%;
+    height: 70%;
+    margin: auto;
+    position: relative;
+}
+
+.text_list li{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    height: 50%;
+    padding: 10px 0;
+}
+
+.text_list li:nth-of-type(1){
+    top: 0;
+}
+.text_list li:nth-of-type(2){
+    bottom: 0;
+}
+
+#workDiv{
+    /* background-color: #ededed; */
+}
+
+
+#workDiv .inner{
+    overflow: hidden;
+}
+
+#work_list{
+    height: 85%;
+    overflow: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+#work_list li{
+    width: 49%;
+    height: 60%;
+    margin-bottom: 5%;
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: #ffffff;
+}
+
+.work_imgBox{
+    width: 100%;
+    height: 80%;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid #555555;
+}
+
+.work_imgBox a{
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.work_imgBox img{
+    height: 100%;
+}
+
+.work_text{
+    width: 100%;
+    height: 25%;
+    padding: 5px 20px;
+}
+
+.work_text h3{
+    font-size: clamp(20px, 1.7vw, 45px);
+}
+
+.work_text p{
+    font-size: clamp(16px, 1.5vw, 32px);
+    color: #666666;
+}
+
+#contactDiv{
+    position: relative;
+}
+
+
+#contactDiv .inner #titleBox h2{
+    text-align: center;
+}
+
+#bottom{
+    position: absolute;
+    bottom: 0;
+}
+
+#email{
+    width: 100%;
+    height: 30%;
+    min-height: 225px;
+    margin: 0 auto;
+}
+#email a{
+    display: block;
+    width: 100%;
+    height: 100%;
+    margin: 0 auto;
+}
+#email a img{
+    display: block;
+    width: 15%;
+    margin: 0 auto;
+}
+#email a h3{
+    width: 100%;
+    height: 40%;
+    font-size: clamp(20px, 5vw, 80px);
+    margin: 0 auto;
+    text-align: center;
+}
+
+#email:hover a img{
+    filter: invert(48%) sepia(98%) saturate(3932%) hue-rotate(226deg) brightness(101%) contrast(101%);
+}
+#email:hover a h3{
+    color: #6b66ff;
+}
+
+#visit{
+    width: 100%;
+    height: 10%;
+    margin: 0 auto;
+}
+#visit p{
+    display: block;
+    margin: 0 auto;
+    text-align: center;
+    font-size: clamp(16px, 3vw, 32px);
+}
+#rolling{}
+.roll_text{}
+
+#bottom{
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translate(-50%);
+    width: 100%;
+    max-width: 1200px;
+    height: 50px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+#bottom span{
+    font-size: clamp(16px, 3vw, 32px);
+    width: 100%;
+    height: 100%;
+    line-height: 50px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* PC 1920 이상 */
+@media all and (min-width:1921px){
+    #photo, #comment{
+        height: 40%;
+    }
+
+    #email{
+        height: 20%;
+    }
+}
+
+
+
+
+
+
+
+
+
+/* Tablet 가로 */
+@media all and (min-width:768px) and (max-width:1023px){
+
+    body{
+        height:auto;
+        overflow:auto;
+    }
+
+    #wrap{
+        height:auto;
+    }
+
+    main{
+        height:auto;
+    }
+
+    #pc_menu{
+        /* display:none; */
+    }
+
+    #mobile_menu_btn{
+        display: block;
+        position: absolute;
+        top: 5px;
+        right: 0;
+        cursor: pointer;
+        width: 70px;
+        height: 70px;
+    }
+
+    #mobile_list{
+        position: fixed;
+        right: 0;
+        top: 0;
+        width: 30%;
+        height: 100dvh;
+        background-color: #ffffff;
+    }
+
+    #mobile_menu{
+        width: 100%;
+        height: 100%;
+    }
+
+    .content{
+        height:auto;
+        min-height:100dvh;
+    }
+
+    .inner{
+        height: 110dvh;
+        position: relative;
+    }
+
+    #contactDiv.content{
+        height: auto;
+        min-height: 600px;
+    }
+
+    #contactDiv .inner{
+        height: auto;
+    }
+
+    #photo, #comment{
+        height: 30%;
+    }
+
+    #skill{
+        width: 99%;
+        height: calc(var(--height) * 1.5);
+        height: 20%;
+        margin: var(--margin) 0;
+        /* background-color: #dcdcdc; */
+    }
+
+    #experience, #education{
+        width: 45%;
+        height: 15%;
+        margin: 0;
+    }
+
+    #experience{
+        margin-right: 9%;
+    }
+
+
+    #email{
+        height: 15%;
+    }
+
+    #visit{
+        height: 5%;
+    }
+
+
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/*Mobile 가로 & Tablet 세로버전*/
+/* Mobile */
+@media all and (max-width:767px){
+
+    html{
+        overflow-x: hidden;
+    }
+    body{
+        height:auto;
+        overflow:auto;
+        overflow-x: hidden;
+    }
+
+    #wrap{
+        height:auto;
+    }
+
+    main{
+        height:auto;
+    }
+
+    #pc_menu{
+        /* display: none; */
+    }
+
+    .content{
+        height:auto;
+        min-height:auto;
+        padding-top: 80px;
+    }
+
+    #homeDiv{
+        height:100dvh;
+        min-height:100dvh;
+    }
+
+    /* inner height 해제 */
+    .inner{
+        position:relative;
+        height:auto;
+        overflow:visible;
+        transform:none;
+        left:auto;
+        bottom:auto;
+        margin:0 auto;
+    }
+
+    /* ABOUT 영역 */
+    #aboutBox{
+        display:block;
+    }
+
+    #photo,
+    #comment,
+    #skill,
+    #experience,
+    #education{
+        width:100%;
+        height:auto;
+        margin:30px 0;
+    }
+
+    #comment p{
+        height:auto;
+    }
+
+    /* skill 내부 */
+    #skill_list{
+        height:auto;
+    }
+
+    #skill_list li{
+        height:auto;
+        margin-bottom:20px;
+    }
+
+    .skill_box{
+        position:relative;
+        /* height:auto; */
+        bottom:auto;
+        /* transform:none; */
+    }
+
+    /* experience / education */
+    .text_list{
+        height:auto;
+    }
+
+    .text_list li{
+        position:relative;
+        transform:none;
+        left:auto;
+        height:auto;
+        padding:10px 0;
+    }
+
+    /* WORK 영역 */
+    #workDiv .inner{
+        height:auto;
+    }
+
+    #work_list{
+        height:auto;
+        overflow:visible;
+        display:block;
+    }
+
+    #work_list li{
+        width:100%;
+        height:auto;
+        margin-bottom:40px;
+    }
+
+    .work_imgBox{
+        height:auto;
+    }
+
+    .work_imgBox img{
+        width:100%;
+        height:auto;
+    }
+
+    .work_text{
+        height:auto;
+    }
+
+    /* CONTACT 영역 */
+    #contactDiv.content{
+        padding: 0;
+        min-height: 400px;
+    }
+
+    #contactDiv .inner{
+        height:auto;
+    }
+
+    #email{
+        height:auto;
+        margin-bottom:30px;
+        min-height: initial;
+    }
+
+    #visit{
+        height:auto;
+        margin-bottom:40px;
+    }
+
+}
+
